@@ -1,0 +1,16 @@
+# Ambiente virtual
+.venv/
+
+# Credenciais
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
